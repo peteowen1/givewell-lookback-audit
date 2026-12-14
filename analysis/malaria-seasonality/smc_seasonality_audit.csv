@@ -1,0 +1,21 @@
+loc_id,country,region,lat,gw_cycles,n_cycles,gw_prop_season,who_rain_4mo,who_eligible,bio_fixed_share,bio_oracle_share,gap_vs_gw_pp,onset_sd_wks,oos_jitter_loss_pp,drift_wks_decade,gw_ce_xcash,implied_ce_xcash,fixed_start_wk
+NGA_OYO,Nigeria,Oyo (Ibadan),7.38,5.0,5,0.7,0.57,NO (<60%),0.559,0.56,-14.1,1.27,0.03,0.24,16.52,13.2,26
+TGO,Togo,North SMC (Kara/Savanes),9.55,4.0,4,0.7,0.658,YES,0.588,0.592,-11.2,1.55,0.29,0.31,8.01,6.73,29
+UGA_KAR,Uganda,Karamoja (Moroto),2.53,5.0,5,0.62,0.558,NO (<60%),0.604,0.653,-1.6,5.47,5.11,-3.39,6.66,6.49,20
+NGA_KOG,Nigeria,Kogi (Lokoja),7.8,5.0,5,0.7,0.648,YES,0.717,0.721,1.7,1.73,0.09,0.73,27.73,28.41,26
+DRC_HL,DRC,Haut-Lomami (Kamina),-8.74,4.0,4,0.515,0.623,YES,0.534,0.547,1.9,4.78,1.64,-1.16,11.29,11.7,27
+DRC_TAN,DRC,Tanganyika (Kalemie),-5.95,4.0,4,0.515,0.631,YES,0.539,0.556,2.4,4.17,2.4,-0.67,12.89,13.48,24
+NGA_FCT,Nigeria,FCT (Abuja),9.06,5.0,5,0.7,0.698,YES,0.729,0.737,2.9,1.91,0.25,0.54,14.61,15.23,26
+CIV,Côte d'Ivoire,North SMC (Korhogo/Savanes),9.45,5.0,5,0.7,0.631,YES,0.736,0.748,3.6,1.65,1.7,0.12,8.52,8.96,27
+NGA_PLA,Nigeria,Plateau (Jos),9.9,5.0,5,0.7,0.765,YES,0.746,0.774,4.6,3.18,4.59,-1.34,25.18,26.84,23
+NGA_NAS,Nigeria,Nasarawa (Lafia),8.5,5.0,5,0.7,0.679,YES,0.75,0.764,5.0,2.38,0.77,0.57,26.6,28.5,26
+DRC_LUA,DRC,Lualaba (Kolwezi),-10.72,4.0,4,0.515,0.717,YES,0.595,0.613,8.0,3.23,1.79,-0.28,12.27,14.17,22
+BFA,Burkina Faso,National (Ouagadougou),12.37,4.31,4,0.7,0.822,YES,0.842,0.853,14.2,1.19,0.98,0.49,13.31,16.02,29
+SSD_NBEG,South Sudan,Northern Bahr El Ghazal,8.77,5.0,5,0.7,0.728,YES,0.856,0.868,15.6,1.24,2.24,1.03,5.23,6.4,25
+MOZ_NAM,Mozambique,Nampula,-15.12,4.0,4,0.515,0.796,YES,0.68,0.697,16.5,1.66,2.13,1.04,8.47,11.19,28
+NGA_KEB,Nigeria,Kebbi (Birnin Kebbi),12.45,4.0,4,0.7,0.854,YES,0.868,0.879,16.8,1.03,0.8,0.24,61.53,76.27,28
+DRC_HK,DRC,Haut-Katanga (Lubumbashi),-11.66,4.0,4,0.515,0.786,YES,0.685,0.696,17.0,1.63,1.3,0.38,10.28,13.67,25
+NGA_BAU,Nigeria,Bauchi,10.31,5.0,5,0.7,0.809,YES,0.892,0.906,19.2,1.47,2.02,-0.0,49.53,63.1,25
+NGA_SOK,Nigeria,Sokoto,13.06,4.0,4,0.7,0.892,YES,0.918,0.929,21.8,0.94,0.46,0.38,55.98,73.4,28
+NGA_BOR,Nigeria,Borno (Maiduguri),11.83,4.0,4,0.7,0.897,YES,0.957,0.968,25.7,0.98,1.05,-0.18,55.53,75.96,29
+TCD,Chad,SMC Belt (N'Djamena-Moundou),10.8,4.67,5,0.7,0.857,YES,0.967,0.974,26.7,1.05,0.91,0.3,16.36,22.6,26

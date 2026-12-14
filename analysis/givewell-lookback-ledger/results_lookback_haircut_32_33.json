@@ -1,0 +1,143 @@
+{
+  "n_lookback_records": 10,
+  "core_grant_lookbacks": {
+    "n": 7,
+    "median_revision_ratio": 0.5,
+    "mean_log_ratio": -0.452,
+    "sd_log_ratio": 0.77,
+    "one_sigma_multiplier_band": [
+      0.46,
+      2.16
+    ]
+  },
+  "all_records_sd_log_ratio": 0.84,
+  "monitoring_haircut": {
+    "n_pairs": 6,
+    "unverified_mean_ratio": 0.796,
+    "implied_mean_haircut_pct": 20.4,
+    "dsw_kenya_reach_ratio": 0.65,
+    "dsw_full_ce_ratio_2022_to_2026": 0.286
+  },
+  "portfolio_stress_test_oct2026": {
+    "n_programs": 28,
+    "n_headline_ge_10x": 20,
+    "n_verified_p50_ge_10x": 19,
+    "n_unverified_p50_ge_10x": 17,
+    "n_high_confidence_p75_ge_10x_verified": 14,
+    "borderline_fragile_programs": [
+      {
+        "org": "AMF (ITNs)",
+        "program": "DRC",
+        "headline_xcash": 14.6613855990093,
+        "unverified_median_xcash": 11.29,
+        "p_ge_10x_verified": 78.5,
+        "p_ge_10x_unverified": 60.0
+      },
+      {
+        "org": "AMF (ITNs)",
+        "program": "Nigeria, PMI states",
+        "headline_xcash": 13.8493358462644,
+        "unverified_median_xcash": 10.62,
+        "p_ge_10x_verified": 74.4,
+        "p_ge_10x_unverified": 55.2
+      },
+      {
+        "org": "AMF (ITNs)",
+        "program": "Togo",
+        "headline_xcash": 8.72127289937282,
+        "unverified_median_xcash": 6.67,
+        "p_ge_10x_verified": 35.0,
+        "p_ge_10x_unverified": 20.2
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "Togo \u2014 North SMC (Kara/Savanes)",
+        "headline_xcash": 8.01,
+        "unverified_median_xcash": 6.14,
+        "p_ge_10x_verified": 28.2,
+        "p_ge_10x_unverified": 15.7
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "DRC \u2014 Haut-Lomami (Kamina)",
+        "headline_xcash": 11.29,
+        "unverified_median_xcash": 8.71,
+        "p_ge_10x_verified": 57.8,
+        "p_ge_10x_unverified": 38.7
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "DRC \u2014 Tanganyika (Kalemie)",
+        "headline_xcash": 12.89,
+        "unverified_median_xcash": 10.02,
+        "p_ge_10x_verified": 69.5,
+        "p_ge_10x_unverified": 50.1
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "Nigeria \u2014 FCT (Abuja)",
+        "headline_xcash": 14.61,
+        "unverified_median_xcash": 11.32,
+        "p_ge_10x_verified": 78.3,
+        "p_ge_10x_unverified": 59.6
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "C\u00f4te d'Ivoire \u2014 North SMC (Korhogo/Savanes)",
+        "headline_xcash": 8.52,
+        "unverified_median_xcash": 6.63,
+        "p_ge_10x_verified": 33.9,
+        "p_ge_10x_unverified": 19.5
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "DRC \u2014 Lualaba (Kolwezi)",
+        "headline_xcash": 12.27,
+        "unverified_median_xcash": 9.45,
+        "p_ge_10x_verified": 64.8,
+        "p_ge_10x_unverified": 45.7
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "Burkina Faso \u2014 National (Ouagadougou)",
+        "headline_xcash": 13.31,
+        "unverified_median_xcash": 10.11,
+        "p_ge_10x_verified": 70.7,
+        "p_ge_10x_unverified": 50.9
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "Mozambique \u2014 Nampula",
+        "headline_xcash": 8.47,
+        "unverified_median_xcash": 6.53,
+        "p_ge_10x_verified": 33.2,
+        "p_ge_10x_unverified": 18.8
+      },
+      {
+        "org": "Malaria Consortium (SMC)",
+        "program": "DRC \u2014 Haut-Katanga (Lubumbashi)",
+        "headline_xcash": 10.28,
+        "unverified_median_xcash": 7.9,
+        "p_ge_10x_verified": 49.8,
+        "p_ge_10x_unverified": 31.2
+      }
+    ]
+  },
+  "sdu_voi_audit_july2026": {
+    "n_surveys_3yr": 24,
+    "severe_flaw_prior_prob": 0.2,
+    "marginal_reallocation_bar_xcash": 6.0,
+    "expected_overturned_grants_3yr": 4.61,
+    "prob_at_least_1_major_update": 99.4,
+    "voi_xcash_at_20m_mean": 8.6,
+    "voi_xcash_at_20m_median": 8.1,
+    "voi_xcash_at_20m_p10_p90": [
+      3.0,
+      15.0
+    ],
+    "voi_xcash_at_13m_mean": 13.3,
+    "prob_sdu_beats_10x_at_20m": 34.4,
+    "givewell_own_sdu_estimate_xcash": 13.0,
+    "givewell_internal_forecast_prob_gt10x": 40.0
+  }
+}

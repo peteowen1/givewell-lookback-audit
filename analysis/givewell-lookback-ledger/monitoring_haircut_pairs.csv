@@ -1,0 +1,7 @@
+program,metric,indep_to_routine_ratio,low_ratio,high_ratio,verification_regime,source_ref
+DSW Kenya Chlorination (KSWTCS + EA 69-village validation),Households with chlorinated water (reach),0.65,0.6,0.7,Internal monitoring (volunteer list + manual color wheel) vs census,CHECKED: DIL/IPA Mar-Apr 2025 grant L26 ('30-40% fewer people reached')
+DSW Malawi & Uganda (GiveWell 2025 provisional),Chlorination reach prior to DIL/IPA census,0.75,0.67,0.85,Provisional downward haircut applied to routine monitoring,CHECKED: GiveWell 2025 DSW Lookback (~25% lower provisional estimate)
+AMF DRC Net Durability (PDM vs standard model),Effective net lifespan / retention in DRC,0.83,0.78,0.88,Post-distribution monitoring (PDM) discount applied in CEA,CHECKED: AMF-LLIN-DRC-June-2024.txt ('net durability in DRC is 17% lower')
+Deworm the World (Admin tally vs independent coverage survey),Verified treatment coverage vs school admin tally,0.85,0.75,0.95,Administrative reporting vs independent post-MDA coverage survey,CHECKED: GiveWell DtW monitoring & coverage adjustment framework
+Malaria Consortium SMC (EoC / EoR coverage surveys),Verified 4-cycle coverage vs campaign tally,0.9,0.84,0.96,Independent end-of-cycle / end-of-round household surveys,CHECKED: GiveWell Oct 2026 SMC CEA internal/external validity adjustments
+New Incentives N. Nigeria (IDinsight RCT + clinic audits),Verified infant vaccination uptake,1.0,0.95,1.05,Independent RCT + recurring external coverage audits,CHECKED: april-2020-grant.txt & March 2025 extension

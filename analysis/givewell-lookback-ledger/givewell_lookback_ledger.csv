@@ -1,0 +1,21 @@
+program,short_label,category,grant_usd_m,ce_initial,ce_revised,ce_range_note,primary_driver,source_ref,ratio,pct_change,log_ratio
+Evidence Action — Dispensers for Safe Water (2022→2026),"DSW Chlorination
+($65M, 2022→26)",Monitoring Overestimation,65.0,7.0,2.0,7x (Jan 2022) → 5x (Sep 2025 lookback) → ~2x (2026 SDU doc),Independent DIL/IPA/KSWTCS surveys found 30–40% fewer Kenya users than internal monitoring (+ multi-country updates),CHECKED: Survey-Delivery-Units-Service-Contracts-with-IDinsight-and-IPA-July-2026.txt L27; evidence-action-dispensers-for-safe-water-January-2022.txt,0.2857142857142857,-71.42857142857143,-1.252762968495368
+Helen Keller Intl — VAS Nigeria ($7.5M Lookback),"Helen Keller VAS
+Nigeria (2021→25)",Baseline & Counterfactual,7.5,24.0,6.0,"24x → 2–11x across states (6x mid; ~2,200 → ~450 deaths averted)",Lower baseline vitamin A deficiency prevalence than 25% plug + higher counterfactual coverage,CHECKED: GiveWell Jul–Oct 2025 VAS Nigeria Lookback; Helen-Keller-Intl-Vitamin-A-Supplementation-December-2024.txt,0.25,-75.0,-1.3862943611198906
+Helen Keller Intl — VAS Kenya (Exit Update),"Helen Keller VAS
+Kenya (2022→23)",Baseline & Counterfactual,2.5,10.0,5.0,Funded at ~10x bar (Jan 2022) → 5x & exited (Jan 2023),Updated deficiency & counterfactual coverage pushed Kenya below 8–10x bar,CHECKED: Helen-Keller-International-vitamin-A-supplementation-January-2023.txt,0.5,-50.0,-0.6931471805599453
+Evidence Action — Deworm the World Kenya (Exit),"Deworm the World
+Kenya (2021→25)",Declining Baseline Burden,3.0,10.0,5.0,Funded top-charity bar (~10x) → below bar & exit grant (Apr 2025),Substantial drop in baseline worm prevalence in Kenya,CHECKED: Evidence-Actions-Deworm-the-World-Initiative-2027-Funding-for-Nigeria-Kenya-Pakistan-April-2025.txt,0.5,-50.0,-0.6931471805599453
+"CHAI — ORS & Zinc Bauchi, Nigeria","CHAI ORS+Zinc
+Bauchi (2023)",Program Cost Update,4.2,17.0,16.0,17x → 16x after updated implementation assumptions,Minor cost & reach update,CHECKED: clinton-health-access-initiative-oral-rehydration-solution-zinc-bauchi-nigeria-september-2023.txt,0.9411764705882353,-5.882352941176472,-0.060624621816434854
+Malaria Consortium SMC — Subnational Seasonality (Oyo vs Nampula),"SMC Oyo State
+Seasonality Audit",Model Assumption,8.0,16.52,13.2,16.52x → 13.20x (-20.1%) when replacing static 70% share with ERA5/MAP,Subnational seasonality share over-estimated by +14.1 pp in Oyo,CHECKED: analysis/malaria-seasonality/smc_seasonality_audit.csv,0.7990314769975787,-20.09685230024213,-0.22435493850050683
+Malaria Consortium SMC — Nampula Mozambique Seasonality,"SMC Nampula MOZ
+Seasonality Audit",Model Assumption,6.0,8.47,11.19,8.47x → 11.19x (+32.1%) — crosses GiveWell's 10x funding bar!,Static 51.5% placeholder underestimated empirical 68.0% seasonal share,CHECKED: analysis/malaria-seasonality/smc_seasonality_audit.csv,1.321133412042503,32.11334120425029,0.2784900136598708
+AMF Bednets — 8-Country Mortality Harmonization (GBD19→Blend),"AMF 8-Country
+Mortality Blend",Disease Burden Source,85.0,13.08,16.48,"Chad 4.62→9.44x (+104%), Nigeria GF 17.2→24.4x (+42%), Guinea 22.8→21.8x (-4%)",Replacing GBD-2019 with GiveWell's own SMC GBD-2021/UN-IGME mortality blend,CHECKED: analysis/amf-bednets/output/smc-blend-2021.csv,1.2599388379204892,25.993883792048923,0.23106317845227295
+New Incentives — Vaccination CCTs N. Nigeria (2020→2025),"New Incentives
+N. Nigeria (2020→25)",Scale Economies + FX,30.0,11.0,22.0,11x (2020) → 22x original 3 states (9–38x across 9 states; Mar 2025 avg 22x),"Cost per enrolled child fell $39 → $18 from scale, efficiency & Naira devaluation",CHECKED: april-2020-grant.txt L8; new-incentives-extension-of-support-in-northern-nigeria-march-2025.txt,2.0,100.0,0.6931471805599453
+GiveDirectly — Unconditional Cash Transfers (2020→2024/25),"GiveDirectly Cash
+(Spillovers 2020→25)",Spillovers & Mortality,50.0,1.0,3.5,1x old benchmark → 3–4x (3.5x mid) after general-equilibrium spillovers & child mortality,Local economic multiplier (~$2.50) + non-recipient mortality benefits,CHECKED: GiveDirectly-Pilots-of-Cash-Transfer-Program-Variations-November-2025.txt L10,3.5,250.0,1.252762968495368
