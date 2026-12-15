@@ -2,7 +2,9 @@
 
 Reproducible empirical audit of GiveWell's historical grant forecasts, cost-effectiveness lookback revisions, routine multi-year charity renewals, and independent survey verification (`2020-2026`).
 
-Companion repo to [`charity-ce-uncertainty`](https://github.com/peteowen1/charity-ce-uncertainty) (GiveWell AMF Bednets Monte Carlo uncertainty rebuild).
+Companion repo to [`charity-ce-uncertainty`](https://github.com/peteowen1/charity-ce-uncertainty), [`famine-early-warning-audit`](https://github.com/peteowen1/famine-early-warning-audit), and [`eyesight-cea-australia`](https://github.com/peteowen1/eyesight-cea-australia).
+
+> **How to read `x` / `xCash` (multiples of cash):** GiveWell benchmarks every charity against **GiveDirectly** unconditional cash transfers (`1x cash` ≈ **US$1,248 per DALY-equivalent** under GiveWell's Oct 2026 moral weights). GiveWell's `8x–10x` funding bar corresponds to ~US$125–$156 per DALY-equivalent. **SDU** = independent Survey Delivery Unit; **VoI** = expected Value of Information.
 
 ---
 
