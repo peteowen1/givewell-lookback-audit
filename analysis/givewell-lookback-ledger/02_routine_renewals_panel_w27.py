@@ -218,8 +218,8 @@ def main() -> None:
     (AN_DIR / "results_routine_renewals_w27.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
     # Build 2-Panel Editorial Broadsheet Chart
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16.2, 6.8), dpi=180, gridspec_kw={"width_ratios": [1.08, 1.08]})
-    fig.subplots_adjust(wspace=0.33, top=0.80, bottom=0.14, left=0.10, right=0.97)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16.2, 6.9), dpi=180, gridspec_kw={"width_ratios": [1.08, 1.08]})
+    fig.subplots_adjust(wspace=0.33, top=0.80, bottom=0.16, left=0.09, right=0.97)
 
     # Panel A: Distribution of ALL 50 Routine Renewal Revisions vs Formal Lookback Volatility Band!
     bins = np.linspace(-1.4, 1.4, 17)
@@ -298,11 +298,12 @@ def main() -> None:
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(False)
 
-    fig.suptitle("Wave 3 W2-7: Auditing 50 Primary-Source GiveWell Routine Renewals (Removing Lookback Selection Bias)", fontsize=12.4, fontweight="bold", x=0.06, ha="left", y=0.95)
+    fig.suptitle("Auditing 50 Primary-Source GiveWell Routine Renewals (Removing Lookback Selection Bias)", fontsize=12.4, fontweight="bold", x=0.06, ha="left", y=0.95)
     fig.text(
-        0.06, 0.02,
+        0.06, 0.015,
+        "Metric: CE_revised / CE_prior compares consecutive published GiveWell cost-effectiveness estimates (in multiples of GiveDirectly cash; 8x–10x = GiveWell funding bar). SD(log) measures typical multiplicative swing.\n"
         "Sources: 50 verified consecutive country/state CE transitions extracted directly from GiveWell Top-Charity grant pages (2020–2026: AMF, Malaria Consortium, Helen Keller, New Incentives, Deworm the World) + Oct 2026 AMF/SMC sheets.",
-        fontsize=7.2, color=MUTED, parse_math=False,
+        fontsize=7.1, color=MUTED, parse_math=False,
     )
     out_p = OUT_DIR / "02_routine_renewals_selection_bias_w27.png"
     fig.savefig(out_p)

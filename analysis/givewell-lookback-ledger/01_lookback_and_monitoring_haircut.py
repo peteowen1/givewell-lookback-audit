@@ -401,8 +401,8 @@ def main() -> None:
     print(json.dumps(sdu_voi, indent=2))
 
     # Build Broadsheet 2-Panel Editorial Chart
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15.8, 6.8), dpi=180, gridspec_kw={"width_ratios": [1.18, 1.02]})
-    fig.subplots_adjust(wspace=0.40, top=0.80, bottom=0.14, left=0.14, right=0.97)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16.4, 6.9), dpi=180, gridspec_kw={"width_ratios": [1.15, 1.05]})
+    fig.subplots_adjust(wspace=0.48, top=0.80, bottom=0.16, left=0.13, right=0.98)
 
     # Panel A: Historical GiveWell CEA Revisions (% Change, Sorted Diverging Bar Chart)
     plot_l = ledger.sort_values("pct_change", ascending=True).reset_index(drop=True)
@@ -422,7 +422,7 @@ def main() -> None:
 
     ax1.set_yticks(y)
     ax1.set_yticklabels(plot_l["short_label"], fontsize=7.9, fontweight="bold", color=INK)
-    ax1.set_xlim(-245, 405)
+    ax1.set_xlim(-245, 445)
     ax1.set_xlabel("Published CEA Revision (% Change from Initial Grant Estimate)", fontsize=8.8)
     ax1.set_title(
         f"A. The GiveWell Lookback Ledger (2021–2026)\nCore Lookbacks SD(log rev) = {sd_log_core:.2f} (1σ Swing: {np.exp(-sd_log_core):.2f}x – {np.exp(sd_log_core):.2f}x)",
@@ -473,9 +473,10 @@ def main() -> None:
 
     fig.suptitle("How Much Do GiveWell Estimates Move? The Lookback Ledger & Monitoring Haircut", fontsize=12.6, fontweight="bold", x=0.05, ha="left", y=0.95)
     fig.text(
-        0.05, 0.02,
+        0.05, 0.015,
+        "Metric: 'x cash' = multiples of GiveDirectly direct cash (1x ≈ $1,248/DALY under GiveWell moral weights; 10x = GiveWell top-charity bar). SDU = independent Survey Delivery Unit; VoI = Value of Information.\n"
         "Sources: Primary GiveWell grant pages & 2025–2026 lookbacks (DSW $65M, Helen Keller VAS, New Incentives, Deworm the World, GiveDirectly, Jul 2026 IDinsight/IPA SDU contracts) + Oct 2026 AMF/SMC CEAs. 10,000 Monte Carlo draws.",
-        fontsize=7.5, color=MUTED, parse_math=False,
+        fontsize=7.1, color=MUTED, parse_math=False,
     )
     out_p = OUT_DIR / "01_givewell_lookback_and_haircut.png"
     fig.savefig(out_p)
